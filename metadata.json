@@ -1,0 +1,5 @@
+{
+  "name": "AI Alarm Clock",
+  "description": "A smart alarm clock that uses Gemini AI to generate a challenge to wake you up, followed by a personalized morning briefing including weather, news, and a motivational quote.",
+  "requestFramePermissions": []
+}
